@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price,supplier_name
+P001,Wireless Mouse,Electronics,650.0,Supplier_2
+P002,Mechanical Keyboard,Electronics,2400.0,Supplier_3
+P003,USB-C Hub,Electronics,1200.0,Supplier_4
+P004,Bluetooth Speaker,Electronics,1800.0,Supplier_1
+P005,Cotton T-Shirt,Apparel,550.0,Supplier_2
+P006,Denim Jeans,Apparel,1500.0,Supplier_3
+P007,Running Shoes,Footwear,2800.0,Supplier_4
+P008,Casual Sneakers,Footwear,2100.0,Supplier_1
+P009,Ceramic Mug,Uncategorized,300.0,Supplier_2
+P010,LED Desk Lamp,Home,950.0,Supplier_3
+P011,Water Bottle,Home,450.0,Supplier_4
+P012,Backpack,Accessories,1300.0,Supplier_1
+P013,Leather Wallet,Accessories,850.0,Supplier_2
+P014,Notebook Set,Stationery,250.0,Unknown Supplier
+P015,Smart Watch,Electronics,4500.0,Supplier_4

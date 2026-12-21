@@ -1,0 +1,8 @@
+transaction_id,customer_id,product_id,store_id,transaction_date,quantity,unit_price,discount,payment_mode,reject_reason
+T0151,C001,P001,S001,2026-05-10,-2,650.0,0.0,Card,Invalid quantity
+T0152,C002,P002,S002,2026-06-12,1,0.0,0.0,UPI,Invalid unit_price
+T0153,C003,P003,S003,2026-07-08,1,1200.0,2000.0,Cash,Invalid discount
+T0155,C005,P005,S004,invalid-date,2,550.0,0.0,UPI,Invalid date
+T0156,,P006,S005,2026-09-01,1,1500.0,50.0,Cash,Missing foreign key
+T0010,C001,P001,S001,2026-03-05,1,650.0,0.0,Card,Duplicate transaction_id
+T0154,C004,P999,S001,2026-08-14,1,500.0,0.0,Card,Orphan foreign key
