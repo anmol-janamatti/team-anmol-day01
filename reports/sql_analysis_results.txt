@@ -1,0 +1,120 @@
+=== SQL BUSINESS ANALYSIS RESULTS ===
+
+## 48. Total sales revenue
+ total_sales_revenue
+            530300.0
+
+## 49. Total number of sales transactions
+ total_transactions
+                150
+
+## 50. Top 10 best-selling products by quantity sold
+product_id        product_name  total_qty_sold
+      P012            Backpack              57
+      P008     Casual Sneakers              46
+      P007       Running Shoes              42
+      P014        Notebook Set              37
+      P011        Water Bottle              35
+      P005      Cotton T-Shirt              33
+      P004   Bluetooth Speaker              30
+      P009         Ceramic Mug              29
+      P013      Leather Wallet              24
+      P002 Mechanical Keyboard              21
+
+## 51. Top 5 customers by total purchase value
+customer_id customer_name  total_purchase_value
+       C018   Customer_18               40700.0
+       C008       Unknown               36500.0
+       C023   Customer_23               36250.0
+       C019   Customer_19               36150.0
+       C020   Customer_20               30400.0
+
+## 52. Monthly sales revenue
+ year  month month_name  monthly_revenue
+ 2026      1    January          35500.0
+ 2026      2   February          43100.0
+ 2026      3      March          48200.0
+ 2026      4      April          32450.0
+ 2026      5        May          88150.0
+ 2026      6       June          41350.0
+ 2026      7       July          41000.0
+ 2026      8     August          38850.0
+ 2026      9  September          48250.0
+ 2026     10    October          22500.0
+ 2026     11   November          55650.0
+ 2026     12   December          35300.0
+
+## 53. Store with highest sales revenue
+store_id    store_name  total_revenue
+    S004 Marina Outlet       136200.0
+
+## 54. Category-wise sales revenue
+     category  category_revenue
+     Footwear          211900.0
+  Electronics          138950.0
+  Accessories           92200.0
+      Apparel           38000.0
+         Home           32750.0
+   Stationery            8350.0
+Uncategorized            8150.0
+
+## 55. Average transaction value
+ avg_transaction_value
+               3535.33
+
+## 56. Customers who have not made any purchases
+customer_id customer_name      city
+       C028   Customer_28 Bengaluru
+       C029   Customer_29   Chennai
+       C030   Customer_30 Hyderabad
+
+## 57. Products that have never been sold
+product_id product_name    category
+      P015  Smart Watch Electronics
+
+## 58. Total discount provided by each store
+store_id     store_name  total_discount
+    S004  Marina Outlet          2500.0
+    S001  Central Plaza          2350.0
+    S005     Deccan Hub          2300.0
+    S002   North Square          2050.0
+    S003 Tech Park Mart          1400.0
+
+## 59. Highest-revenue month
+ year  month month_name  revenue
+ 2026      5        May  88150.0
+
+## 60. Percentage contribution of each category to total revenue
+     category  category_revenue  pct_contribution
+     Footwear          211900.0             39.96
+  Electronics          138950.0             26.20
+  Accessories           92200.0             17.39
+      Apparel           38000.0              7.17
+         Home           32750.0              6.18
+   Stationery            8350.0              1.57
+Uncategorized            8150.0              1.54
+
+## 61. Rank stores based on total sales revenue using window function
+store_id     store_name  total_revenue  revenue_rank
+    S004  Marina Outlet       136200.0             1
+    S005     Deccan Hub       118100.0             2
+    S002   North Square       100100.0             3
+    S003 Tech Park Mart        92150.0             4
+    S001  Central Plaza        83750.0             5
+
+## 62. Customers whose total purchase value exceeds average customer purchase value
+customer_id customer_name  total_spend
+       C018   Customer_18      40700.0
+       C008       Unknown      36500.0
+       C023   Customer_23      36250.0
+       C019   Customer_19      36150.0
+       C020   Customer_20      30400.0
+       C009    Customer_9      29900.0
+       C026   Customer_26      28450.0
+       C014   Customer_14      23150.0
+       C012   Customer_12      22750.0
+       C004    Customer_4      21250.0
+       C003    Customer_3      20750.0
+       C002    Customer_2      20700.0
+       C001    Customer_1      20500.0
+       C007    Customer_7      19850.0

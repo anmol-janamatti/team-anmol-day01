@@ -1,0 +1,21 @@
+=== DATA QUALITY & VALIDATION REPORT ===
+
+Source sales rows:              157
+Loaded Fact_Sales rows:         150
+Rejected rows:                  7
+Reconciled (loaded + rejected): 157 (Match: True)
+
+Duplicate transaction_ids:      0
+Orphan customer_ids:            0
+Orphan product_ids:             0
+Orphan store_ids:               0
+Net sales formula mismatches:   0
+
+Rejected rows by reason:
+  Invalid quantity: 1
+  Invalid unit_price: 1
+  Invalid discount: 1
+  Invalid date: 1
+  Missing foreign key: 1
+  Duplicate transaction_id: 1
+  Orphan foreign key: 1
