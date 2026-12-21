@@ -1,0 +1,61 @@
+=== RETAIL DATA PROFILING REPORT ===
+
+--- CUSTOMERS ---
+Shape: 32 rows x 6 columns
+Data types:
+  customer_id: object
+  customer_name: object
+  Email: object
+  City: object
+  State: object
+  registration_date: object
+Missing values:
+  customer_name: 1
+  Email: 1
+Full duplicate rows: 0
+Duplicate customer_id: 2
+
+--- PRODUCTS ---
+Shape: 15 rows x 5 columns
+Data types:
+  product_id: object
+  product_name: object
+  category: object
+  unit_price: float64
+  supplier_name: object
+Missing values:
+  category: 1
+  supplier_name: 1
+Full duplicate rows: 0
+
+--- STORES ---
+Shape: 5 rows x 5 columns
+Data types:
+  store_id: object
+  store_name: object
+  city: object
+  state: object
+  store_manager: object
+Missing values:
+  None
+Full duplicate rows: 0
+
+--- SALES_TRANSACTIONS ---
+Shape: 157 rows x 9 columns
+Data types:
+  transaction_id: object
+  customer_id: object
+  product_id: object
+  store_id: object
+  transaction_date: object
+  quantity: int64
+  unit_price: float64
+  discount: float64
+  payment_mode: object
+Missing values:
+  customer_id: 1
+Full duplicate rows: 0
+Duplicate transaction_id: 1
+Invalid quantity (<=0 or NaN): 1
+Invalid unit_price (<=0 or NaN): 1
+Invalid discount (<0 or >gross): 2
