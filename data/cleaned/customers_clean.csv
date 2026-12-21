@@ -1,0 +1,31 @@
+customer_id,customer_name,email,city,state,registration_date
+C001,Customer_1,cust1@example.com,Mumbai,Maharashtra,2025-02-02
+C002,Customer_2,cust2@example.com,Mumbai,Maharashtra,2025-03-03
+C003,Customer_3,cust3@example.com,Delhi,Delhi,2025-04-04
+C004,Customer_4,cust4@example.com,Delhi,Delhi,2025-05-05
+C005,Customer_5,unknown@invalid.local,Bengaluru,Karnataka,2025-06-06
+C006,Customer_6,cust6@example.com,Bengaluru,Karnataka,2025-07-07
+C007,Customer_7,cust7_new@example.com,Pune,Maharashtra,2026-01-15
+C008,Unknown,cust8@example.com,Hyderabad,Telangana,2025-09-09
+C009,Customer_9,cust9@example.com,Pune,Maharashtra,2025-10-10
+C010,Customer_10,cust10@example.com,Kolkata,West Bengal,2025-11-11
+C011,Customer_11,cust11@example.com,Mumbai,Maharashtra,2025-12-12
+C012,Customer_12,unknown@invalid.local,Mumbai,Maharashtra,2025-01-13
+C013,Customer_13,cust13@example.com,Mumbai,Maharashtra,2025-02-14
+C014,Customer_14,cust14@example.com,Delhi,Delhi,2025-03-15
+C015,Customer_15,cust15@example.com,Delhi,Delhi,2025-04-16
+C016,Customer_16,cust16@example.com,Bengaluru,Karnataka,2025-05-17
+C017,Customer_17,cust17@example.com,Bengaluru,Karnataka,2025-06-18
+C018,Customer_18,cust18@example.com,Chennai,Tamil Nadu,2025-07-19
+C019,Customer_19,unknown@invalid.local,Hyderabad,Telangana,2025-08-20
+C020,Customer_20,cust20@example.com,Pune,Maharashtra,2025-09-21
+C021,Customer_21,cust21@example.com,Kolkata,West Bengal,2025-10-22
+C022,Customer_22,cust22@example.com,Mumbai,Maharashtra,2025-11-23
+C023,Customer_23,cust23@example.com,Mumbai,Maharashtra,2025-12-24
+C024,Customer_24,cust24@example.com,Mumbai,Maharashtra,2025-01-25
+C025,Customer_25,cust25@example.com,Delhi,Delhi,2025-02-26
+C026,Customer_26,cust26@example.com,Delhi,Delhi,2025-03-27
+C027,Customer_27,cust27@example.com,Bengaluru,Karnataka,2025-04-01
+C028,Customer_28,cust28@example.com,Bengaluru,Karnataka,2025-05-02
+C029,Customer_29,cust29@example.com,Chennai,Tamil Nadu,2025-06-03
+C030,Customer_30,cust30@example.com,Hyderabad,Telangana,2025-07-04
