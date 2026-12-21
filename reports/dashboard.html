@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Retail Sales DWH Dashboard</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+    .kpis { display: flex; gap: 16px; margin-bottom: 24px; }
+    .kpi { background: #fff; padding: 16px 24px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .kpi h2 { margin: 0; font-size: 28px; color: #2563eb; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; }
+    .card { background: #fff; padding: 12px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .card img { width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <h1>Retail Sales Data Warehouse Dashboard</h1>
+  <div class="kpis">
+    <div class="kpi"><small>Total Sales Revenue</small><h2>530,300.00</h2></div>
+    <div class="kpi"><small>Total Transactions</small><h2>150</h2></div>
+  </div>
+  <div class="grid">
+    <div class="card"><img src="charts/monthly_trend.png" alt="Monthly Sales Trend"></div>
+    <div class="card"><img src="charts/top_products.png" alt="Top 10 Products"></div>
+    <div class="card"><img src="charts/store_sales.png" alt="Store Sales"></div>
+    <div class="card"><img src="charts/category_share.png" alt="Category Share"></div>
+    <div class="card"><img src="charts/top_customers.png" alt="Top 5 Customers"></div>
+    <div class="card"><img src="charts/city_sales.png" alt="City Sales"></div>
+  </div>
+</body>
+</html>
